@@ -1,0 +1,13 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="step7m" name="ArrayMax">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Начало -> Создать массив -> max = первый элемент -> Цикл: если элемент > max, max = элемент -> Вывести max -> Конец" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="840" height="120" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
