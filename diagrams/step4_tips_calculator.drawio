@@ -1,0 +1,13 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="step4" name="Tips">
+    <mxGraphModel dx="1000" dy="900" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Начало -> Ввести счет и процент -> Чаевые = счет * (процент / 100) -> Итого = счет + чаевые -> Вывести результат -> Конец" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90" y="120" width="820" height="120" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
